@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="CreaTone — ваш персональний кишеньковий аудіоредактор. Перетворюйте будь-яке відео на кастомні рінгтони для iPhone за лічені секунди. Плавне згасання, Bass Boost, 3D Surround.">
+  <meta name="keywords"
+    content="ringtone, tones, maker, cutter, audio, bass, boost, trimmer, convert, mp3, extractor, sound, effects, fade, custom, рінгтон, створити рінгтон, обрізати аудіо, баси">
+  <meta name="author" content="CreaTone Team">
+
+  <!-- OpenGraph Metadata -->
+  <meta property="og:title" content="CreaTone – make you vibe | Ringtone Maker">
+  <meta property="og:description"
+    content="Перетворюйте улюблені відео на кастомні рінгтони за лічені секунди. Додайте баси та 3D ефекти!">
+  <meta property="og:image" content="img/ua/1.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://creatone.app">
+
+  <title>CreaTone – make you vibe | Ringtone Maker</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@400;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="lang-ua">
+
+  <!-- Ambient Glowing Backgrounds -->
+  <div class="glow-orb glow-1"></div>
+  <div class="glow-orb glow-2"></div>
+  <div class="glow-orb glow-3"></div>
+
+  <!-- Header Section -->
+  <header class="app-header">
+    <div class="header-container">
+      <a href="#" class="logo">
+        <img src="img/logo.png" alt="CreaTone Logo" class="logo-img">
+      </a>
+
+      <div class="header-actions">
+        <!-- Language Switcher -->
+        <div class="lang-switcher">
+          <button id="lang-ua-btn" class="lang-btn active" aria-label="Змінити мову на українську">UA</button>
+          <button id="lang-en-btn" class="lang-btn" aria-label="Change language to English">EN</button>
+        </div>
+        <a href="#" id="header-download-btn" class="btn-app-store-header">
+          <svg class="apple-logo" viewBox="0 0 170 170" width="14" height="14" fill="currentColor">
+            <path
+              d="M150.37 130.25c-2.45 5.66-5.35 10.87-8.71 15.66-4.58 6.53-8.33 11.05-11.22 13.56-4.48 4.12-9.28 6.23-14.42 6.35-3.69 0-8.14-1.05-13.32-3.18-5.19-2.12-9.97-3.17-14.34-3.17-4.58 0-9.49 1.05-14.75 3.17-5.26 2.13-9.5 3.24-12.74 3.35-4.34.13-9.13-1.92-14.35-6.15-2.88-2.38-6.67-6.94-11.37-13.7-5.13-7.46-9.36-16.14-12.7-26.04-3.35-9.9-5.02-19.8-5.02-29.7 0-14.41 3.73-26.27 11.19-35.56 7.46-9.3 16.65-13.97 27.57-14.02 5.02 0 10.37 1.59 16.03 4.79 5.66 3.19 9.68 4.79 12.06 4.79 2.02 0 5.92-1.54 11.68-4.63 5.76-3.09 11.03-4.53 15.82-4.3 11.36.46 20.36 4.79 26.98 12.98-9.96 6.03-14.88 14.35-14.77 24.97.11 8.5 3.24 15.65 9.4 21.46 6.15 5.8 13.43 9.07 21.84 9.8 1.02 2.66 1.83 5.4 2.45 8.23zM119.22 33.68c0-7.23 2.53-13.88 7.59-19.95 5.06-6.07 11.45-9.74 19.16-11.03.11.85.16 1.76.16 2.72 0 6.91-2.58 13.43-7.75 19.55-5.17 6.12-11.53 9.94-19.06 11.43-.07-.94-.1-1.87-.1-2.72z" />
+          </svg>
+          <span>
+            <span class="btn-subtitle">Download on the</span>
+            <span class="btn-title">App Store</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-container">
+        <div class="hero-content">
+          <div class="badge">
+            <span class="ua-text">🔥 Твій унікальний вайб</span>
+            <span class="en-text">🔥 Your Unique Vibe</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="ua-text">Створюй власні <span class="gradient-text">рінгтони</span> за секунди</span>
+            <span class="en-text">Create custom <span class="gradient-text">ringtones</span> in seconds</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            <span class="ua-text">Втомилися від стандартних та нудних звуків виклику? Вставте будь-яке посилання на
+              відео та створіть свій власний звуковий вайб!</span>
+            <span class="en-text">Tired of standard, boring alert sounds? Paste any video link and shape your very own
+              audio vibe in seconds!</span>
+          </p>
+
+          <!-- Soundwave Animation -->
+          <div class="hero-soundwave" id="hero-soundwave-visualizer" aria-hidden="true">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+          </div>
+
+
+        </div>
+
+        <!-- Phone Mockup Frame Container -->
+        <div class="hero-mockup-wrapper">
+          <div class="iphone-mockup" id="iphone-mockup-container">
+            <!-- Screen image frame -->
+            <img src="img/iphone-frame.png" class="iphone-frame-img" alt="iPhone mockup frame">
+            <div class="iphone-screen">
+              <!-- Screenshot images representing the slides -->
+              <img id="carousel-screen" src="img/ua/1.jpg" alt="CreaTone App Screenshot" class="screen-image">
+            </div>
+
+            <!-- Controls -->
+            <button id="phone-carousel-prev" class="carousel-control prev" aria-label="Попередній скріншот">⟨</button>
+            <button id="phone-carousel-next" class="carousel-control next" aria-label="Наступний скріншот">⟩</button>
+          </div>
+
+          <!-- Slide indicators -->
+          <div class="carousel-indicators" id="carousel-dots">
+            <button class="dot active" id="carousel-indicator-1" data-index="1" aria-label="Скріншот 1"></button>
+            <button class="dot" id="carousel-indicator-2" data-index="2" aria-label="Скріншот 2"></button>
+            <button class="dot" id="carousel-indicator-3" data-index="3" aria-label="Скріншот 3"></button>
+            <button class="dot" id="carousel-indicator-4" data-index="4" aria-label="Скріншот 4"></button>
+            <button class="dot" id="carousel-indicator-5" data-index="5" aria-label="Скріншот 5"></button>
+            <button class="dot" id="carousel-indicator-6" data-index="6" aria-label="Скріншот 6"></button>
+          </div>
+
+          <div class="carousel-caption">
+            <p id="carousel-desc-text">
+              <span class="ua-text">1. Головний екран — вставляй посилання та витягуй звук.</span>
+              <span class="en-text">1. Home Screen — paste links and extract audio.</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section" id="features">
+      <div class="section-header">
+        <h2 class="section-title">
+          <span class="ua-text">Можливості <span class="gradient-text">CreaTone</span></span>
+          <span class="en-text">Key Features of <span class="gradient-text">CreaTone</span></span>
+        </h2>
+        <p class="section-subtitle">
+          <span class="ua-text">Усе необхідне для створення ідеального рінгтону в одному додатку.</span>
+          <span class="en-text">Everything you need to create the perfect ringtone in a single pocket app.</span>
+        </p>
+      </div>
+
+      <div class="features-grid">
+        <!-- Feature 1 -->
+        <div class="feature-card" id="feature-card-1">
+          <div class="feature-card-header">
+            <div class="feature-icon">🔗</div>
+            <h3 class="feature-card-title">
+              <span class="ua-text">Імпорт за посиланням</span>
+              <span class="en-text">Import via Link</span>
+            </h3>
+          </div>
+          <p class="feature-card-text">
+            <span class="ua-text">Вставляйте лінки на відео та миттєво витягуйте з них чистий звук високої якості.
+              Жодних складних завантажень.</span>
+            <span class="en-text">Paste links to online videos and instantly extract clean, high-quality audio. No
+              complicated downloads required.</span>
+          </p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="feature-card" id="feature-card-2">
+          <div class="feature-card-header">
+            <div class="feature-icon">✂️</div>
+            <h3 class="feature-card-title">
+              <span class="ua-text">Точна нарізка (Audio Cutter)</span>
+              <span class="en-text">Audio Cutter</span>
+            </h3>
+          </div>
+          <p class="feature-card-text">
+            <span class="ua-text">Зручна та детальна шкала звукової хвилі дозволяє з точністю до мілісекунди обрати
+              найкращий шматок для вашого треку.</span>
+            <span class="en-text">A smooth, detailed waveform viewer lets you slice the perfect clip for your ringtone
+              with millisecond accuracy.</span>
+          </p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="feature-card" id="feature-card-3">
+          <div class="feature-card-header">
+            <div class="feature-icon">📉</div>
+            <h3 class="feature-card-title">
+              <span class="ua-text">Ефекти Fade-In & Fade-Out</span>
+              <span class="en-text">Fade-In & Fade-Out</span>
+            </h3>
+          </div>
+          <p class="feature-card-text">
+            <span class="ua-text">Плавне наростання гучності на початку та затухання в кінці. Дзвінок більше не злякає
+              вас зненацька.</span>
+            <span class="en-text">Gradually ramp up volume at the start and fade out at the end, making your calls sound
+              incredibly professional.</span>
+          </p>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="feature-card" id="feature-card-4">
+          <div class="feature-card-header">
+            <div class="feature-icon">🔊</div>
+            <h3 class="feature-card-title">
+              <span class="ua-text">Потужний Bass Boost</span>
+              <span class="en-text">Bass Boost</span>
+            </h3>
+          </div>
+          <p class="feature-card-text">
+            <span class="ua-text">Прокачайте низькі частоти, щоб ваш рінгтон звучав насичено та качав на повну через
+              динамік смартфону.</span>
+            <span class="en-text">Boost the low frequencies to give your ringtone a rich, heavy bass vibe that bumps
+              through your phone speakers.</span>
+          </p>
+        </div>
+
+        <!-- Feature 5 -->
+        <div class="feature-card" id="feature-card-5">
+          <div class="feature-card-header">
+            <div class="feature-icon">🎧</div>
+            <h3 class="feature-card-title">
+              <span class="ua-text">3D Об'ємний звук</span>
+              <span class="en-text">3D Surround Sound</span>
+            </h3>
+          </div>
+          <p class="feature-card-text">
+            <span class="ua-text">Додайте об'єму, глибини та просторового ефекту вашому аудіо. Звучання, яке вражає з
+              перших секунд.</span>
+            <span class="en-text">Add spatial depth and an immersive dimensional experience to your sound, catching
+              everyone's attention instantly.</span>
+          </p>
+        </div>
+
+        <!-- Feature 6 -->
+        <div class="feature-card" id="feature-card-6">
+          <div class="feature-card-header">
+            <div class="feature-icon">⚡</div>
+            <h3 class="feature-card-title">
+              <span class="ua-text">Швидко та просто</span>
+              <span class="en-text">Quick & Simple</span>
+            </h3>
+          </div>
+          <p class="feature-card-text">
+            <span class="ua-text">Мінімалістичний інтерфейс — жодних складних меню та інструкцій. Створіть звук для
+              дзвінка, будильника чи СМС за 3 кліки.</span>
+            <span class="en-text">A super minimalist UI layout — no complex menus or training. Create tracks for calls,
+              alarms, or SMS in just 3 clicks.</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- App Overview / Benefits Section -->
+    <section class="overview-section">
+      <div class="overview-container">
+        <div class="overview-visual">
+          <div class="floating-circle circle-1"></div>
+          <div class="floating-circle circle-2"></div>
+          <div class="pulse-ring"></div>
+          <div class="music-note note-1">♫</div>
+          <div class="music-note note-2">♪</div>
+          <div class="music-note note-3">♬</div>
+          <span class="center-bell">🔔</span>
+        </div>
+        <div class="overview-text">
+          <h2 class="overview-title">
+            <span class="ua-text">Чому обирають <span class="gradient-text">CreaTone</span>?</span>
+            <span class="en-text">Why Choose <span class="gradient-text">CreaTone</span>?</span>
+          </h2>
+          <ul class="benefit-list">
+            <li>
+              <strong>⚡</strong>
+              <div>
+                <p class="benefit-title">
+                  <span class="ua-text">Супершвидка конвертація відео в аудіо</span>
+                  <span class="en-text">Ultra-fast video-to-audio extraction</span>
+                </p>
+                <p class="benefit-desc">
+                  <span class="ua-text">Наша технологія миттєво обробляє посилання і витягує доріжку без втрати
+                    якості.</span>
+                  <span class="en-text">Our engine processes video links immediately and grabs the audio stream
+                    natively.</span>
+                </p>
+              </div>
+            </li>
+            <li>
+              <strong>📱</strong>
+              <div>
+                <p class="benefit-title">
+                  <span class="ua-text">Універсальне застосування звуків</span>
+                  <span class="en-text">Universal alert customization</span>
+                </p>
+                <p class="benefit-desc">
+                  <span class="ua-text">Встановлюйте кастомні звуки не тільки на дзвінки, але й на будильники,
+                    сповіщення чи конкретні контакти.</span>
+                  <span class="en-text">Assign custom sounds to generic calls, specific alerts, text notifications, or
+                    separate contacts.</span>
+                </p>
+              </div>
+            </li>
+            <li>
+              <strong>⚙️</strong>
+              <div>
+                <p class="benefit-title">
+                  <span class="ua-text">Повна персоналізація</span>
+                  <span class="en-text">Total custom control</span>
+                </p>
+                <p class="benefit-desc">
+                  <span class="ua-text">Регулюйте гучність, ефекти загасання та басів, створюючи звук, який ідеально
+                    підкреслить ваш стиль.</span>
+                  <span class="en-text">Adjust exact volumes, fade-ins, and bass levels, carving out a sound signature
+                    that is uniquely yours.</span>
+                </p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- Download Section (Call to Action) -->
+    <section class="download-section" id="download">
+      <div class="download-container">
+        <h2 class="download-title">
+          <span class="ua-text">Зроби так, щоб твій телефон <br><span class="gradient-text">ловив вайб</span>!</span>
+          <span class="en-text">Make your iPhone <br><span class="gradient-text">vibe with style</span>!</span>
+        </h2>
+        <p class="download-subtitle">
+          <span class="ua-text">Завантажуй CreaTone безкоштовно та виділяйся з кожним вхідним дзвінком.</span>
+          <span class="en-text">Download CreaTone for free and stand out with every incoming ring.</span>
+        </p>
+
+
+
+        <p class="copyright-notice">
+          <span class="ua-text">Вставляючи посилання, ви підтверджуєте, що маєте право на використання цього
+            аудіоконтенту в особистих некомерційних цілях.</span>
+          <span class="en-text">By pasting a link, you confirm that you have the right to use this audio content for
+            personal, non-commercial purposes.</span>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="app-footer">
+    <div class="footer-container">
+      <div class="footer-logo">
+        <!-- <span class="logo-text">Crea<span class="logo-accent">Tone</span></span>
+        <p class="footer-tagline">
+          <span class="ua-text">Твій рінгтон — твій характер.</span>
+          <span class="en-text">Your ringtone, your signature.</span>
+        </p>-->
+      </div>
+
+      <div class="footer-links">
+        <a href="#features">
+          <span class="ua-text">Можливості</span>
+          <span class="en-text">Features</span>
+        </a>
+
+        <a href="privacy.html">
+          <span class="ua-text">Конфіденційність</span>
+          <span class="en-text">Privacy Policy</span>
+        </a>
+
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank"
+          rel="noopener noreferrer">
+          <span class="ua-text">Умови використання (EULA)</span>
+          <span class="en-text">Terms of Use (EULA)</span>
+        </a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 CreaTone - Твій рінгтон — твій характер(Your ringtone, your signature).</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
